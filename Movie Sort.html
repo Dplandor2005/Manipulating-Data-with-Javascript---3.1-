@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Movie List Sorter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    input, button {
+      margin-top: 10px;
+      display: block;
+    }
+    #movieList {
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Movie Title Collector</h1>
+
+  <label for="movieInput">Enter Movie Title:</label>
+  <input type="text" id="movieInput" placeholder="e.g. Star Wars">
+
+  <button onclick="addMovie()">Add Movie</button>
+  <button onclick="displayList()">Display Sorted List</button>
+  <button onclick="resetList()">Reset List</button>
+
+  <div id="movieList"></div>
+
+  <!-- Link to external JavaScript file -->
+  <script src="MovieListSorter.js"></script>
+
+</body>
+</html>
